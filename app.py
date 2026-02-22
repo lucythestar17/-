@@ -7,7 +7,7 @@ from PIL import Image
 import numpy as np
 import matplotlib.pyplot as plt
 
-st.image("snu_logo.jpg", width=120)
+st.image("snu_mark.jpg", width=120)
 
 # --- 페이지 기본 설정 ---
 st.set_page_config(
@@ -94,3 +94,4 @@ if uploaded_file is not None:
     else:
 
         st.warning("아직 붉은색이 약한 상태입니다")
+
